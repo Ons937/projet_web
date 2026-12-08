@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet PFE - Mon Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mon Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours académique</a></li>
+          <li><a href="quiz.html">Quizz</a></li>
+        <li><a href="pfe.html" class="active">Projet PFE</a></li>
+        <li><a href="certification.html">Compétences</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Tutoriel : projet de fin d'études SHOP-RECOUV</h2>
+
+    <section>
+      <h3>Présentation</h3>
+      <p>
+        SHOP-RECOUV est un système d'optimisation géospatiale du recouvrement des créances,
+        développé pour la SONEDE (Direction Régionale Sud : districts D03/Gabès et D53).
+        Il aide les agents de terrain à planifier des tournées plus efficaces.
+      </p>
+      <ul class="tags">
+        <li>Python</li>
+        <li>DBSCAN</li>
+        <li>Uber H3</li>
+        <li>React.js</li>
+        <li>Android</li>
+        <li>Firebase</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Démonstration vidéo</h3>
+      <figure>
+        
+         <video src="../video/Video_V2.mp4" controls width="640" height="360">
+            video not supported
+        </video>
+    
+        <figcaption class="muted">Démonstration du projet</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h3>Fonctionnement</h3>
+      <ol class="steps">
+        <li>
+          <strong>Moteur IA (Python)</strong> : regroupe les dossiers de recouvrement par zones
+          (DBSCAN pondéré, indexation H3) puis calcule l'ordre des visites (plus proche voisin + 2-opt).
+        </li>
+        <li>
+          <strong>Plateforme web (React.js)</strong> : l'administrateur visualise les zones et
+          les tournées, puis les affecte aux agents.
+        </li>
+        <li>
+          <strong>Application mobile (Android)</strong> : l'agent suit sa tournée, avec géolocalisation
+          GPS (geofencing) et synchronisation Firebase même hors ligne.
+        </li>
+      </ol>
+      <figure>
+        <img src="../images/Architecture globale de SHOP-RECOUV.png" alt="Schéma de l'architecture du projet" width="800" height="400">
+        <figcaption class="muted">Architecture globale.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Elghoul Ones- Mini-projet Programmation Web I</p>
+  </footer>
+</body>
+</html>

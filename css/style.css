@@ -1,0 +1,79 @@
+/* Couleurs */
+:root {
+  --bg: #290044;
+  --card: #43049b;
+  --text: #e2e8f0;
+  --accent: #EEE3B0;
+}
+
+/* Base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h2 { color: var(--accent); margin-bottom: 1rem; }
+h3 { margin-bottom: 0.5rem; }
+.muted { color: var(--accent); font-size: 0.9rem; }
+img { max-width: 100%; height: auto; }
+
+/* Header et menu */
+header {
+  background: var(--card);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { font-size: 1.3rem; color: var(--accent); }
+nav ul { list-style: none; display: flex; gap: 1.2rem; }
+nav a { color: var(--text); text-decoration: none; }
+nav a:hover, nav a.active { color: var(--accent); border-bottom: 2px solid var(--accent); }
+
+/* Contenu */
+main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+section, article {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+footer { text-align: center; color: var(--accent); padding: 2rem; }
+
+/* Accueil */
+.hero { text-align: center; }
+.hero img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--accent); }
+.socials { margin-top: 1rem; }
+.socials a { color: var(--accent); margin: 0 0.5rem; }
+
+/* Parcours */
+.timeline article { border-left: 4px solid var(--accent); }
+.formation-head { display: flex; align-items: center; gap: 1rem; }
+.logo { width: 70px; height: 70px; border-radius: 50%; background: white; }
+.diplomes { margin-top: 1rem; max-width: 280px; }
+
+/* Quiz */
+fieldset { border: none; margin-bottom: 1rem; }
+legend { font-weight: bold; }
+label { display: block; }
+button { background: var(--accent); border: none; padding: 0.6rem 1.2rem; border-radius: 8px; cursor: pointer; }
+button.secondary { background: transparent; color: var(--text); border: 1px solid var(--accent); }
+
+/* PFE */
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.tags li { border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.8rem; border-radius: 999px; }
+.steps { padding-left: 1.2rem; }
+figure { margin-top: 1rem; text-align: center; }
+figure video, figure img { width: 100%; }
+
+/* Compétences et certifications */
+.skills, .certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.skill-group, .cert { background: var(--bg); margin-bottom: 0; }
+.cert { text-align: center; }
+.cert img { width: 110px; height: 110px; object-fit: contain; }
